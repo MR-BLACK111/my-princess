@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Orbitron', sans-serif;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* canvas يغطي الخلفية كلها */
+#stars {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  z-index: -1;
+  background: radial-gradient(ellipse at bottom, #1b2735 0%, #090a0f 100%);
+}
+
+header {
+  text-align: center;
+  padding: 100px 20px;
+  background: transparent;
+}
+
+h1 {
+  font-size: 4em;
+  font-family: 'Sacramento', cursive;
+  color: #fff;
+  text-shadow: 0 0 20px #ff00ff, 0 0 40px #00ffff;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 15px #ff00ff, 0 0 30px #00ffff; }
+  to   { text-shadow: 0 0 30px #00ffff, 0 0 60px #ff00ff; }
+}
+
+h2 {
+  text-align: center;
+  margin: 40px 0 20px;
+  font-size: 2.5em;
+  color: #00ffff;
+  text-shadow: 0 0 10px #ff00ff;
+}
+
+section {
+  padding: 30px;
+  margin: 40px auto;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.05);
+  width: 80%;
+  box-shadow: 0 0 25px rgba(255,0,255,0.3);
+  animation: fadeIn 2s ease forwards;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.letter {
+  margin: 20px 0;
+  padding: 20px;
+  border: 2px solid #ff00ff;
+  border-radius: 12px;
+  background: rgba(0,0,0,0.4);
+  transition: 0.3s;
+}
+
+.letter:hover {
+  transform: scale(1.05) rotate(-1deg);
+  box-shadow: 0 0 25px #ff00ff, 0 0 35px #00ffff;
+}
+
+.gallery-item {
+  display: inline-block;
+  margin: 20px;
+  text-align: center;
+}
+
+.gallery-item img {
+  width: 220px;
+  border-radius: 20px;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.gallery-item img:hover {
+  transform: scale(1.2) rotate(2deg);
+  box-shadow: 0 0 30px #ff00ff, 0 0 60px #00ffff;
+}
+
+/* الرسالة الأبدية */
+.eternal-love {
+  font-family: 'Sacramento', cursive;
+  font-size: 2em;
+  text-align: center;
+  color: #ff00ff;
+  text-shadow: 0 0 15px #ff00ff, 0 0 30px #00ffff;
+}
